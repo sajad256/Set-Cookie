@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div
+      style="
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      "
+    >
+      <div>
+        <h2>Cookie Demo Page</h2>
+
+        <button onclick="setCookie('cookie1', 'Value1', 2)">Set Cookie1</button>
+        <button onclick="setCookie('cookie2', 'Value2', 2)">Set Cookie2</button>
+        <br /><br />
+
+        <button onclick="showCookie1()">Get Cookie1</button>
+        <button onclick="showCookie2()">Get Cookie2</button>
+        <br /><br />
+
+        <button onclick="deleteCookie('cookie1')">Delete Cookie1</button>
+        <button onclick="deleteCookie('cookie2')">Delete Cookie2</button>
+        <br /><br />
+
+        <button onclick="showAllCookies()">Display All Cookies</button>
+
+        <p id="output" style="margin-top: 20px; font-weight: bold"></p>
+        <script src="script.js"></script>
+      </div>
+    </div>
+  </body>
+</html>
